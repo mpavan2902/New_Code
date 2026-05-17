@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    /* Reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    nav {
+      background: #222;
+      display: flex;
+      justify-content: center;
+      padding: 15px;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #2a5298;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 2rem;
+      color: #2a5298;
+    }
+
+    .project, .skill {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .project:hover {
+      transform: translateY(-5px);
+    }
+
+    ul {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+
+    ul li {
+      background: #eee;
+      padding: 15px;
+      border-radius: 8px;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    /* Smooth scroll */
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Portfolio</h1>
+    <p>Web Developer | Database | AI Enthusiast</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About</h2>
+    <p style="text-align:center; max-width:700px; margin:auto;">
+      Welcome! This portfolio showcases expertise in full-stack development, databases, and generative AI technologies.
+    </p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project">
+      <h3>ReactJS + MongoDB Application</h3>
+      <p>A web app built with ReactJS frontend and MongoDB backend for managing user data.</p>
+      <a href="#">View Project</a>
+    </div>
+    <div class="project">
+      <h3>Java + DB2 Integration</h3>
+      <p>Enterprise-level application using Java and IBM DB2 for secure data handling.</p>
+      <a href="#">View Project</a>
+    </div>
+    <div class="project">
+      <h3>GenAI Chatbot</h3>
+      <p>Conversational AI powered by ChatGPT and MarkLogic for knowledge storage.</p>
+      <a href="#">View Project</a>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Java</li>
+      <li>ReactJS</li>
+      <li>MongoDB</li>
+      <li>MarkLogic</li>
+      <li>DB2</li>
+      <li>Generative AI</li>
+      <li>ChatGPT Integration</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p style="text-align:center;">📞 Phone: 9999999999</p>
+    <p style="text-align:center;">📧 Email: XYZ12345@gmail.com</p>
+    <p style="text-align:center;">LinkedIn: <a href="#">linkedin.com/in/example</a></p>
+    <p style="text-align:center;">GitHub: <a href="#">github.com/example</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Portfolio | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
